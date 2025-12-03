@@ -1,0 +1,12 @@
+# Compiled Java files
+*.class
+
+# Build directories
+out/
+bin/
+target/
+
+# IDE configuration
+.idea/
+*.iml
+.vscode/
