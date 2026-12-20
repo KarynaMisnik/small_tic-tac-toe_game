@@ -1,4 +1,4 @@
-<div id="user-content-toc"><ul><summary list-style-type: none;><h1>⁣❌⭕ Tic-Tac-Toe, classic game</h1></summary></ul></div>
+## ❌⭕ Tic-Tac-Toe, classic game
 
 A classic Tic-Tac-Toe game built with Java, featuring a graphical user interface and custom typography.
 
